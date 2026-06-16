@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Planets Data</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f7fc;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            background: white;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        caption {
+            font-size: 1.3rem;
+            font-weight: bold;
+            padding: 12px;
+            color: #34495e;
+        }
+
+        th, td {
+            border: 1px solid #ccc;
+            padding: 10px;
+            text-align: center;
+        }
+
+        thead {
+            background: #3498db;
+            color: white;
+        }
+
+        tbody tr:nth-child(even) {
+            background: #f9f9f9;
+        }
+
+        tbody tr:hover {
+            background: #eaf4ff;
+        }
+
+        th[scope="rowgroup"] {
+            background: #ecf0f1;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<h1>Planets of Our Solar System 🪐</h1>
+
+<table>
+    <caption>Data about the planets of our solar system</caption>
+
+    <thead>
+        <tr>
+            <th colspan="2"></th>
+            <th>Name</th>
+            <th>Mass (10²⁴kg)</th>
+            <th>Diameter (km)</th>
+            <th>Density (kg/m³)</th>
+            <th>Gravity (m/s²)</th>
+            <th>Length of Day (hours)</th>
+            <th>Distance from Sun (10⁶km)</th>
+            <th>Mean Temperature (°C)</th>
+            <th>Number of Moons</th>
+            <th>Notes</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        <tr>
+            <th rowspan="4" scope="rowgroup">Terrestrial planets</th>
+            <th scope="row">Mercury</th>
+            <td>Mercury</td>
+            <td>0.330</td>
+            <td>4,879</td>
+            <td>5427</td>
+            <td>3.7</td>
+            <td>4222.6</td>
+            <td>57.9</td>
+            <td>167</td>
+            <td>0</td>
+            <td>Closest planet to the Sun</td>
+        </tr>
+
+        <tr>
+            <th scope="row">Venus</th>
+            <td>Venus</td>
+            <td>4.87</td>
+            <td>12,104</td>
+            <td>5243</td>
+            <td>8.9</td>
+            <td>2802.0</td>
+            <td>108.2</td>
+            <td>464</td>
+            <td>0</td>
+            <td>Hottest planet</td>
+        </tr>
+
+        <tr>
+            <th scope="row">Earth</th>
+            <td>Earth</td>
+            <td>5.97</td>
+            <td>12,756</td>
+            <td>5514</td>
+            <td>9.8</td>
+            <td>24.0</td>
+            <td>149.6</td>
+            <td>15</td>
+            <td>1</td>
+            <td>Our home planet</td>
+        </tr>
+
+        <tr>
+            <th scope="row">Mars</th>
+            <td>Mars</td>
+            <td>0.642</td>
+            <td>6,792</td>
+            <td>3933</td>
+            <td>3.7</td>
+            <td>24.7</td>
+            <td>227.9</td>
+            <td>-65</td>
+            <td>2</td>
+            <td>The Red Planet</td>
+        </tr>
+
+        <tr>
+            <th rowspan="4" scope="rowgroup">Jovian planets</th>
+            <th rowspan="2" scope="rowgroup">Gas giants</th>
+            <td>Jupiter</td>
+            <td>1898</td>
+            <td>142,984</td>
+            <td>1326</td>
+            <td>23.1</td>
+            <td>9.9</td>
+            <td>778.6</td>
+            <td>-110</td>
+            <td>95</td>
+            <td>Largest planet</td>
+        </tr>
+
+        <tr>
+            <td>Saturn</td>
+            <td>568</td>
+            <td>120,536</td>
+            <td>687</td>
+            <td>9.0</td>
+            <td>10.7</td>
+            <td>1433.5</td>
+            <td>-140</td>
+            <td>146</td>
+            <td>Known for its rings</td>
+        </tr>
+
+        <tr>
+            <th rowspan="2" scope="rowgroup">Ice giants</th>
+            <td>Uranus</td>
+            <td>86.8</td>
+            <td>51,118</td>
+            <td>1271</td>
+            <td>8.7</td>
+            <td>17.2</td>
+            <td>2872.5</td>
+            <td>-195</td>
+            <td>28</td>
+            <td>Rotates on its side</td>
+        </tr>
+
+        <tr>
+            <td>Neptune</td>
+            <td>102</td>
+            <td>49,528</td>
+            <td>1638</td>
+            <td>11.0</td>
+            <td>16.1</td>
+            <td>4495.1</td>
+            <td>-200</td>
+            <td>16</td>
+            <td>Farthest known planet</td>
+        </tr>
+
+        <tr>
+            <th colspan="2" scope="row">Dwarf planets</th>
+            <td>Pluto</td>
+            <td>0.0146</td>
+            <td>2,377</td>
+            <td>2095</td>
+            <td>0.7</td>
+            <td>153.3</td>
+            <td>5906.4</td>
+            <td>-225</td>
+            <td>5</td>
+            <td>Reclassified as a dwarf planet in 2006</td>
+        </tr>
+    </tbody>
+</table>
+
+</body>
+</html>
